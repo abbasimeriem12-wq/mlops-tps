@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+node_modules/
+mlruns/
+mlartifacts/
+*.db
+*.log
+.idea/
+.vscode/

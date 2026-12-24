@@ -1,0 +1,7 @@
+pandas
+openpyxl
+scikit-learn
+mlflow
+pyyaml
+matplotlib
+joblib
